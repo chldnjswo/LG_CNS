@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 292" width="1080" height="292" role="img" aria-label="LG CNS Learning Archive by Wonjae Choi">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#141428"/><stop offset="1" stop-color="#351735"/></linearGradient>
+    <linearGradient id="top" x2="1" y2="1"><stop stop-color="#ff9e94"/><stop offset="0.54" stop-color="#f33771"/><stop offset="1" stop-color="#ad0955"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffb3cd" opacity=".28"/></pattern>
+    <path id="tile" d="M-139 0 Q-139 -6 -127 -12 L-15 -68 Q0 -75 15 -68 L127 -12 Q151 0 127 12 L15 68 Q0 75 -15 68 L-127 12 Q-139 6 -139 0Z"/>
+  </defs>
+  <rect width="1080" height="292" rx="22" fill="url(#bg)"/>
+  <rect x="574" y="18" width="484" height="256" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+    <rect x="56" y="49" width="32" height="5" rx="2" fill="#ff507c"/>
+    <text x="103" y="58" font-size="17" letter-spacing="4" font-weight="bold" fill="#ffb3c8">WONJAE CHOI</text>
+    <text x="50" y="159" font-size="100" font-weight="bold" letter-spacing="-4">LG CNS<tspan fill="#ff507c">.</tspan></text>
+    <text x="56" y="218" font-size="34" letter-spacing="1" fill="#efe5f4">Learning Archive</text>
+    <text x="58" y="257" font-size="15" letter-spacing="3" fill="#c3b5d3">JAVA SE　 /　 VIBE CODING</text>
+  </g>
+  <g transform="translate(824 100)" xmlns:xlink="http://www.w3.org/1999/xlink" stroke-width="2">
+    <use xlink:href="#tile" y="94" fill="#281933" stroke="#835585"/>
+    <use xlink:href="#tile" y="64" fill="#572044" stroke="#d76799"/>
+    <use xlink:href="#tile" y="34" fill="#9c1b54" stroke="#fa7296"/>
+    <use xlink:href="#tile" y="9" fill="#960d4e"/>
+    <use xlink:href="#tile" fill="url(#top)" stroke="#ff9dae"/>
+    <path d="M-34 -15 L-60 0 -34 15 M34 -15 L60 0 34 15 M13 -25 L-13 25" fill="none" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-179 45h22m-11 -11v22M145 -48h30m-15 -15v30M139 119h14m-7 -7v14" stroke="#ffadc7" stroke-width="3"/>
+  </g>
+</svg>
