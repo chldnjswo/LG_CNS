@@ -9,8 +9,6 @@
   <a href="#java">Java</a>　·　<a href="#vibe">Vibe Coding</a>　·　<a href="https://github.com/chldnjswo">최원재 프로필 ↗</a>
 </p>
 
-<a id="java"></a>
-
 ## Java
 
 **[JavaSE_Project ↗](https://github.com/chldnjswo/JavaSE_Project)**  
